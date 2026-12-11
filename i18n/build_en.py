@@ -23,7 +23,7 @@ sys.path.insert(0, str(HERE))
 import i18n  # noqa: E402
 import jslits  # noqa: E402
 
-SITE_URL = 'https://mg-princess.github.io/serving-security-framework-site/'
+SITE_URL = 'https://bbls-security.org/'
 TITLE_KO, TITLE_EN = 'LLM 서빙엔진 보안 검증 프레임워크', 'LLM Serving Engine Security Verification Framework'
 DESC_KO = ('이 프레임워크는 실제로 어떤 모델과 코드가 사용되는지, 요청 간 데이터가 분리되는지, 부하가 커져도 정상 요청을 '
            '처리할 수 있는지를 계획 및 설계부터 폐기까지 확인하도록 돕는다.')
