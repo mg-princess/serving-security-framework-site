@@ -1,0 +1,665 @@
+[
+{
+"name": "title 보안 점검·시험 및 결과 판정 · 837",
+"box": [
+2028825,
+2052637,
+11049000,
+561975
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "보안 점검·시험 및 결과 판정",
+"sz": "2900",
+"b": "1",
+"color": "#0B163F",
+"font": "페이퍼로지 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "보안 점검·시험 및 결과 판정"
+},
+{
+"name": "section 시험 준비 · 841",
+"box": [
+2505075,
+3205162,
+10229850,
+342900
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "시험 준비",
+"sz": "1750",
+"b": "1",
+"color": "#FFFFFF",
+"font": "페이퍼로지 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "시험 준비"
+},
+{
+"name": "section 시험·판정·승인 검토 · 844",
+"box": [
+2505075,
+6958012,
+10229850,
+342900
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "시험·판정·승인 검토",
+"sz": "1750",
+"b": "1",
+"color": "#FFFFFF",
+"font": "페이퍼로지 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "시험·판정·승인 검토"
+},
+{
+"name": "label 환경 확인 · 856",
+"box": [
+2524125,
+4814887,
+2667000,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "환경 확인",
+"sz": "1500",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "환경 확인"
+},
+{
+"name": "body 대상·정책·경로·자산 · 857",
+"box": [
+2524125,
+5167312,
+2667000,
+447675
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "대상·정책·경로·자산",
+"sz": "1150",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "대상·정책·경로·자산"
+},
+{
+"name": "label 점검·시험 선정 · 863",
+"box": [
+6286500,
+4814887,
+2667000,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "점검·시험 선정",
+"sz": "1500",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "점검·시험 선정"
+},
+{
+"name": "body 변경 영향·적용 조건·필수 증거 · 864",
+"box": [
+6286500,
+5167312,
+2667000,
+447675
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "변경 영향·적용 조건·필수 증거",
+"sz": "1150",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "변경 영향·적용 조건·필수 증거"
+},
+{
+"name": "label 시험 환경 준비 · 869",
+"box": [
+10048875,
+4814887,
+2667000,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "시험 환경 준비",
+"sz": "1500",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "시험 환경 준비"
+},
+{
+"name": "body 자료·판본·계측·복구 절차 · 870",
+"box": [
+10048875,
+5167312,
+2667000,
+447675
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "자료·판본·계측·복구 절차",
+"sz": "1150",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "자료·판본·계측·복구 절차"
+},
+{
+"name": "label 시험·증거 수집 · 874",
+"box": [
+2476500,
+8577262,
+2762250,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "시험·증거 수집",
+"sz": "1500",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "시험·증거 수집"
+},
+{
+"name": "body 정상·위반·실패 조건 실행 · 875",
+"box": [
+2476500,
+8929687,
+2762250,
+447675
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "정상·위반·실패 조건 실행",
+"sz": "1150",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "정상·위반·실패 조건 실행"
+},
+{
+"name": "label 결과 판정·보고 · 881",
+"box": [
+6238875,
+8577262,
+2762250,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "결과 판정·보고",
+"sz": "1500",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "결과 판정·보고"
+},
+{
+"name": "body 충족·미충족·미확인·비적용 · 882",
+"box": [
+6238875,
+8929687,
+2762250,
+447675
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "충족·미충족·미확인·해당 없음",
+"sz": "1150",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "충족·미충족·미확인·해당 없음"
+},
+{
+"name": "label 운영 승인 검토 · 886",
+"box": [
+10001250,
+8577262,
+2762250,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "운영 승인 검토",
+"sz": "1500",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "운영 승인 검토"
+},
+{
+"name": "body 승인·보류·예외 / 운영 기준 반영 · 887",
+"box": [
+10001250,
+8929687,
+2762250,
+447675
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "승인·보류·예외 / 운영 기준 반영",
+"sz": "1150",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "승인·보류·예외 / 운영 기준 반영"
+},
+{
+"name": "body 선정 시험 실행 · 893",
+"box": [
+3571875,
+6272212,
+1905000,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "선정 시험 실행",
+"sz": "1150",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "선정 시험 실행"
+},
+{
+"name": "body 보완 후 재점검 · 895",
+"box": [
+9839325,
+6272212,
+2286000,
+295275
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "보완 후 재점검",
+"sz": "1150",
+"b": null,
+"color": "#087F87",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "보완 후 재점검"
+}
+]

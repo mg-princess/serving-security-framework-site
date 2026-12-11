@@ -1,0 +1,222 @@
+ko	en	kind
+코드에서 확인한 차이	Differences confirmed in code	exact
+수행 방법	How to perform	exact
+점검 대상	Check target	exact
+점검 방법	Check method	exact
+판정 기준	Verdict criteria	exact
+보완 방법	Remediation	exact
+세부시험과 구현 근거	Detailed tests and implementation basis	exact
+적용 대상	Applies to	exact
+권장 설정·조치	Recommended settings and actions	exact
+확인 방법	How to verify	exact
+남길 자료	Records to keep	exact
+시험 준비	Test preparation	exact
+시험에서 확인할 내용	What the test verifies	exact
+시험 순서	Test steps	exact
+기능·환경별 시험	Tests by feature and environment	exact
+담당자와 시험 준비	Owners and test preparation	exact
+요구의 근거와 구체화	Basis and details of the requirement	exact
+함께 확인할 보호 요구	Protection requirements to verify together	exact
+관련 보안 기준	Related security standards	exact
+따로 기록할 결과	Results to record separately	exact
+보존된 실행 결과	Preserved run results	exact
+설정·실행 방법 펼쳐 보기	Show setup and run steps	exact
+변경 영향과 시험 선정	Change impact and test selection	exact
+vLLM 적용 자료	vLLM reference materials	exact
+SGLang 적용 자료	SGLang reference materials	exact
+실행 안내	Run guide	prefix
+실행과 기대 결과.	Run and expected result.	prefix
+관련 근거:	Related basis:	prefix
+점검 결과:	Check result:	prefix
+관련 위협 시나리오	Related threat scenarios	prefix
+부록 B · 코드 실행 제한	Appendix B · Code execution restrictions	prefix
+다른 엔진과 버전	Applying to other engines and versions	prefix
+vLLM 서비스의 환경 파일	In the vLLM service environment file	prefix
+SGLang은 /etc/serving/	For SGLang, set the following keys in /etc/serving/	prefix
+아래는 두 엔진	Below is the minimal request	prefix
+허용 역할의 정상 처리	First verify that permitted roles	prefix
+보완·복원	Remediation and restoration.	prefix
+설정·인증 근거	Configuration and authentication basis:	prefix
+보호 조치:	Protective measures:	prefix
+성립 조건.	Preconditions.	prefix
+발생 과정.	How it happens.	exact
+영향.	Impact.	prefix
+보호 조치.	Protective measures.	prefix
+점검 사항.	What to check.	prefix
+유의 사항.	Notes.	prefix
+적용 위치.	Where it applies.	prefix
+성립 조건:	Preconditions:	prefix
+공격·실패 상황	Attack or failure situation	exact
+발생 과정:	How it happens:	prefix
+발생 원리·상황:	Mechanism and situation:	prefix
+관련 보호 분야:	Related protection areas:	prefix
+보호 요구:	Protection requirements:	prefix
+방어 위치:	Where to protect:	prefix
+적용 범위와 조건:	Scope and conditions:	prefix
+확인할 정상 동작:	Normal behavior to verify:	prefix
+점검·판정 기준:	Check and verdict criteria:	prefix
+관련 점검:	Related checks:	prefix
+해당 유형으로 분류한 이유:	Why it is classified this way:	prefix
+분류:	Category:	prefix
+위협 유형:	Threat type:	prefix
+STRIDE 분류 이유:	Reason for the STRIDE classification:	prefix
+해당 분류가 적용되는 조건:	When this classification applies:	prefix
+위반되는 보호 조건과 영향	Violated protection conditions and impact	exact
+관련 근거와 시험에서 확인할 내용	Related basis and what the test verifies	exact
+공격자와 필요 권한.	Attacker and required privileges.	prefix
+관련 약점(CWE):	Related weaknesses (CWE):	prefix
+주체·처음 가진 권한:	Actor and initial privileges:	prefix
+주체:	Actor:	prefix
+적용 조건:	Applicability conditions:	prefix
+점검 기준:	Check criteria:	prefix
+확인할 증거:	Evidence to verify:	prefix
+함께 확인할 원리:	Mechanisms to verify together:	prefix
+관련 원리·조건:	Related mechanisms and conditions:	prefix
+관련 경로·보호 요구:	Related paths and protection requirements:	prefix
+도출 근거(Q):	Derivation basis (Q):	prefix
+정책:	Policy:	prefix
+공개 사례·패치에서 확인할 점:	What to check in public cases and patches:	prefix
+주요 보호 요구:	Primary protection requirements:	prefix
+관련 시나리오	Related scenarios	exact
+구분:	Type:	prefix
+실제 구성을 확인하는 이유:	Why verify the actual configuration:	prefix
+발생 상황.	Situation.	prefix
+실패 계기:	Failure trigger:	prefix
+개요.	Overview.	prefix
+정상 대조:	Normal-behavior comparison:	prefix
+미충족:	Not met:	prefix
+미확인:	Unverified:	prefix
+적용 조건·확인할 접점	Applicability conditions and touchpoints to verify	exact
+확인할 것	What to verify	exact
+이 근거가 설명하는 보호 조건:	Protection condition this basis explains:	prefix
+증거:	Evidence:	prefix
+이 질문과의 관계:	Relation to this question:	prefix
+보안 위협 점검:	Security threat checks:	prefix
+방법·근거	Method and basis	exact
+정상 대조	Normal-behavior comparison	exact
+이 Q와 관련된 위반 조건	Violation conditions related to this Q	exact
+미확인	Unverified	exact
+관련 위험·장애 조건:	Related risk and failure conditions:	prefix
+관련 구현과 시험 근거	Related implementation and test basis	exact
+일반 장애와 복구 확인:	General failure and recovery checks:	prefix
+적용 조건	Applicability conditions	exact
+서빙 점검에서 확보할 자료	Material to obtain in serving checks	exact
+추가로 확인할 증거	Additional evidence to verify	exact
+관련 생애주기 점검	Related lifecycle checks	exact
+관련 세부 점검	Related detailed checks	exact
+서빙엔진에서 확인	Verify in the serving engine	exact
+조직에서 추가 확인	Additional checks by the organization	exact
+운영 질문	Operational questions	exact
+엔진에 직접 접속해 허용되지 않은 추론·관리 작업 실행	Connecting directly to the engine to run non-permitted inference or administrative operations	contains
+프록시 경로 재작성 후 실제 API의 인증·권한 검사 누락	Missing authentication and authorization checks on the actual API after proxy path rewriting	contains
+추론용 키로 모델 변경·관리 작업 실행	Changing models or running administrative operations with an inference key	contains
+전달된 사용자 정보를 위조해 다른 사용자 권한 사용	Forging passed user information to use another user's permissions	contains
+모델 선택값을 바꿔 허용되지 않은 모델 실행	Changing the model selection value to run a non-permitted model	contains
+요청 ID가 겹쳐 다른 요청의 결과 조회·취소	Looking up or canceling another request's results through overlapping request IDs	contains
+다른 사용자가 저장한 응답 조회·변경	Retrieving or changing responses stored by another user	contains
+모델 별칭의 연결 대상을 바꿔 승인되지 않은 모델 제공	Serving an unapproved model by changing the target a model alias points to	contains
+대화 템플릿을 바꿔 입력 검사 우회	Bypassing input checks by changing the chat template	contains
+토큰 ID 직접 입력 경로에서 필수 입력 검사 누락	Missing required input checks on the direct token ID input path	contains
+잘못된 토큰 입력으로 추론 처리 방해	Disrupting inference processing with malformed token input	contains
+생성 옵션을 조합해 실행 오류 유발	Triggering execution errors by combining generation options	contains
+다른 공유 그룹의 캐시 salt로 권한 밖 KV 캐시 재사용	Unauthorized KV cache reuse using another sharing group's cache salt	contains
+캐시 키가 입력 차이를 구분하지 못해 잘못된 계산 결과 재사용	Reuse of incorrect computation results because the cache key fails to distinguish input differences	contains
+KV 캐시 적중 신호와 응답 시간 차이로 비공개 프롬프트 추정	Inferring private prompts from KV cache hit signals and response time differences	contains
+배치 슬롯 이동·재사용 시 이전 요청의 토큰 제한이 다음 요청에 적용됨	A previous request's token limits are applied to the next request when batch slots are moved or reused	contains
+GPU 메모리 경계 오류로 다른 요청의 자료 노출	Exposure of another request's data through a GPU memory boundary error	contains
+입력 크기와 생성 개수를 늘려 자원 고갈	Resource exhaustion by increasing input size and the number of generations	contains
+요청량·우선순위를 독점해 다른 사용자 처리 방해	Disrupting processing for other users by monopolizing request volume or priority	contains
+응답을 천천히 받아 연결·출력 버퍼 점유	Occupying connections and output buffers by receiving responses slowly	contains
+디버그 응답을 계속 저장해 메모리 고갈	Memory exhaustion by continuously storing debug responses	contains
+로컬 소켓에 접속해 내부 제어 기능 호출	Connecting to a local socket to call internal control functions	contains
+침해된 모델 실행 프로세스가 공유 권한으로 피해 확대	A compromised model execution process escalating damage through shared privileges	contains
+GPU 프로세스 사이 통신 도청·변조	Eavesdropping on or tampering with communication between GPU processes	contains
+prefill→decode 전송에서 KV 캐시나 완료 상태가 다른 요청에 연결됨	In prefill→decode transfers, the KV cache or completion state is linked to another request	contains
+모델 제출자가 자기 모델의 승인 기록 위조	Model submitter forging the approval record of their own model	contains
+배포 계정으로 허용 범위 밖 환경·모델 변경	Changing environments or models outside the permitted scope with a deployment account	contains
+승인 후 파일·경로를 바꿔 다른 모델 로딩	Loading a different model by changing files or paths after approval	contains
+승인에서 빠진 설정·추가 파일로 모델 동작 변경	Model behavior changed by settings or additional files left out of the approval	contains
+이미지 태그·시작 명령을 바꿔 다른 코드 실행	Running different code by changing the image tag or start command	contains
+가중치 누락·변환 차이로 승인한 모델과 다르게 실행	Running differently from the approved model because of missing weights or conversion differences	contains
+요청에서 코드 버전을 바꿔 승인되지 않은 코드 로딩 유도	Inducing unapproved code loading by changing the code version in a request	contains
+모델에 포함된 승인되지 않은 Python 코드 실행	Execution of unapproved Python code bundled with a model	contains
+플러그인 발견·허용 검사 차이로 승인되지 않은 코드 실행	Unapproved code execution due to a mismatch between plugin discovery and allow checks	contains
+작업을 거부하기 전에 플러그인 초기화 코드 실행	Plugin initialization code runs before the operation is rejected	contains
+Python 실행 모드에 따라 동적 import의 모듈 허용 검사 누락	Module allow check for dynamic imports skipped depending on the Python execution mode	contains
+모델 체크포인트 역직렬화 중 승인되지 않은 코드 실행	Unapproved code execution during model checkpoint deserialization	contains
+모델의 chat template 처리 중 허용 범위 밖 동작 또는 자원 과다 사용	Behavior outside the permitted scope, or excessive resource use, while the model's chat template is processed	contains
+공유 컴파일 캐시를 바꿔 승인되지 않은 코드 실행	Running unapproved code by altering the shared compile cache	contains
+이전 컴파일 결과를 재사용해 현재 구성과 다르게 실행	Execution that diverges from the current configuration because an earlier compilation result is reused	contains
+컴파일이 중단된 결과물을 완성본으로 사용	Using the output of an interrupted compilation as complete	contains
+필수 검사의 오류·미실행을 통과로 처리	Errors or non-execution of required checks treated as a pass	contains
+자동 파일 선택으로 승인되지 않은 형식 로딩	Loading of an unapproved format through automatic file selection	contains
+가중치 공유 실패 후 승인되지 않은 파일로 전환	Switch to an unapproved file after weight sharing fails	contains
+서버의 저장소 자격으로 허용 범위 밖 자료 접근	Accessing data outside the permitted scope with the server's repository credentials	contains
+자격 만료·누락 후 승인되지 않은 접근 방식 사용	Use of an unapproved access method after credentials expire or go missing	contains
+모델 실행 프로세스에 불필요하게 전달된 비밀정보 탈취	Theft of secrets unnecessarily passed to model execution processes	contains
+승인된 코드의 과도한 실행 권한으로 피해 확대	Damage escalated through excessive execution privileges of approved code	contains
+크거나 잘못된 모델·배포 자료로 준비 자원 고갈	Exhaustion of preparation resources by large or malformed model or distribution artifacts	contains
+재시도·미완성 파일이 쌓여 모델 준비 비용 초과	Model preparation cost overrun from accumulated retries and incomplete files	contains
+다운로드가 덜 된 파일을 완성본으로 사용	Using an incompletely downloaded file as complete	contains
+가중치 공유 서비스에서 권한 밖 모델 읽기	Reading models outside one's permissions from a weight-sharing service	contains
+가중치 공유 메시지 역직렬화 중 허용되지 않은 객체·명령 처리	Disallowed objects or commands processed during deserialization of weight-sharing messages	contains
+공유 가중치를 바꿔 다른 모델·실행 세대와 섞이게 함	Swapping shared weights so that they mix with a different model or execution generation	contains
+공유 캐시 전체를 해제해 다른 작업의 가중치 사용 방해	Disrupting other jobs' use of weights by releasing the entire shared cache	contains
+일부 TP 워커가 준비되기 전에 추론 요청 접수	Inference requests accepted before some TP workers are ready	contains
+승인·준비 확인을 건너뛰고 서비스 재개	Service resumed without approval and readiness checks	contains
+실행 중 모델 교체로 가중치·KV 캐시 세대 혼합	Weights and KV cache generations mixed by live model replacement	contains
+요청 취소 뒤에도 GPU 작업·출력·참조가 남음	GPU work, output, or references remain after a request is canceled	contains
+모델 실행 프로세스 장애 뒤 그룹 자원 정리 실패	Failure to clean up group resources after a model execution process failure	contains
+자동 재시도로 작업이 중복 실행되거나 결과가 섞임	Automatic retries cause duplicate execution or mixed results	contains
+권한을 철회한 뒤에도 새 요청 실행	New requests executing even after permissions are revoked	contains
+권한 철회 전의 세션·연결로 계속 접근	Continued access through sessions or connections from before permission revocation	contains
+폐기한 자격정보의 사본으로 금지된 접근 재개	Resuming forbidden access with copies of retired credentials	contains
+이전 백업을 복원하며 철회된 모델·자격도 되살림	Revoked models and credentials revived while restoring an old backup	contains
+변조된 백업을 복원해 실행·서비스에 사용	Restoring a tampered backup and using it for execution or service	contains
+삭제에서 빠진 사본으로 자료 열람	Data access through a copy missed by deletion	contains
+스냅샷 복원 검증이 끝나기 전에 추론 요청 접수	Inference requests admitted before snapshot restore verification is complete	contains
+응답 옵션·오류 메시지로 비공개 입력·내부 정보 노출	Exposure of private input and internal information through response options and error messages	contains
+로그 읽기 권한으로 비공개 입력 사본 열람	Viewing private input copies with log read permission	contains
+진단 자료 조회권으로 고권한 재실행 도구 사용	Using a high-privilege replay tool with read access to diagnostic data	contains
+변조된 진단 파일을 읽은 replay 도구가 권한 밖 동작 수행	A replay tool that reads a tampered diagnostic file performs actions beyond its permissions	contains
+설정을 바꿔 금지된 사용통계 보고 재개	Changing settings to resume forbidden usage statistics reporting	contains
+허용되지 않은 사용통계 항목·목적지로 전송	Sending non-permitted usage statistics items or to non-permitted destinations	contains
+보존 기한이 지난 사용통계 사본 열람	Viewing usage statistics copies past their retention period	contains
+요청값을 바꿔 로그의 사용자·처리 결과 오인 유도	Changing request values to mislead log readers about the user or the processing outcome	contains
+기록 수집 장애를 놓쳐 증거 없이 시험 통과 판정	Test judged as passed without evidence because a log collection failure was missed	contains
+다른 파일·실행의 기록을 섞어 승인 여부 잘못 판단	Approval status misjudged by mixing records from other files or runs	contains
+헬스 체크는 정상으로 표시되지만 실제 추론은 중단됨	Health check shows healthy while actual inference has stopped	contains
+프로파일러가 종료 응답을 반환한 뒤에도 데이터 수집이 계속됨	Data collection continues after the profiler returns a stop response	contains
+기록을 지우거나 바꿔 사고 흔적 은폐	Hiding incident traces by deleting or altering records	contains
+엔진에서 수집기로 보내는 기록 도청·변조	Eavesdropping on or tampering with records sent from the engine to the collector	contains
+수집기에서 저장소로 보내는 기록 도청·변조	Eavesdropping on or tampering with records sent from the collector to storage	contains
+인증·인가 우회	Authentication and authorization bypass	contains
+모델·결과 객체의 접근 권한 위반	Access permission violations on models and result objects	contains
+입력 변환 경로의 정책 우회	Policy bypass in input transformation paths	contains
+잘못된 입력으로 인한 실행 오류	Execution errors caused by malformed input	contains
+캐시 격리 위반과 비공개 입력 추정	Cache isolation violations and inference of private inputs	contains
+요청 상태 혼입과 GPU 메모리 오류	Request state mix-ups and GPU memory errors	contains
+자원 고갈과 서비스 거부	Resource exhaustion and denial of service	contains
+내부 제어 접점 침해와 통신 변조	Compromise of internal control interfaces and tampering with communications	contains
+승인·배포 권한 오용	Misuse of approval and deployment permissions	contains
+공급물 변조와 승인 대상 불일치	Tampered artifacts and mismatches with the approved target	contains
+비승인 코드·객체 실행	Execution of unapproved code or objects	contains
+컴파일 캐시 변조와 잘못된 재사용	Compile cache tampering and incorrect reuse	contains
+검사 실패 후 사용과 대체 경로 우회	Use after failed inspection and bypass through fallback paths	contains
+서버 자격·실행 권한 오용	Misuse of server credentials and execution permissions	contains
+모델 준비 중 자원 고갈과 불완전 파일 사용	Resource exhaustion during model preparation and use of incomplete files	contains
+공유 가중치 무단 접근과 수명 오류	Unauthorized access to shared weights and lifetime errors	contains
+불완전한 상태의 서비스 재개	Service resumption in an incomplete state	contains
+종결 실패와 중복 실행	Termination failures and duplicate execution	contains
+권한 철회 뒤 접근 지속	Continued access after permission revocation	contains
+복원 검증 실패와 사본 잔존	Restore verification failures and residual copies	contains
+응답·진단 자료 유출과 재실행 오용	Leakage of response and diagnostic data, and misuse of replay	contains
+사용통계의 생성·전송 정책 위반	Usage statistics generation and transmission policy violations	contains
+감사기록 오염과 실행 상태 오판	Audit log corruption and misjudged execution state	contains
+관측 자료의 전송 중 노출·변조	Exposure or tampering of observability data in transit	contains
+S 신원 사칭	S Spoofing	contains
+T 변조	T Tampering	contains
+R 행위 부인	R Repudiation	contains
+I 정보 노출	I Information disclosure	contains
+D 서비스 거부	D Denial of service	contains
+E 권한 상승	E Elevation of privilege	contains

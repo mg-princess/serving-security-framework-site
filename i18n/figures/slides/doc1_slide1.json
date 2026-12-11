@@ -1,0 +1,791 @@
+[
+{
+"name": "title",
+"box": [
+1633537,
+123825,
+9334500,
+447675
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "LLM 서빙엔진 보안 검증 프레임워크",
+"sz": "2175",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "LLM 서빙엔진 보안 검증 프레임워크"
+},
+{
+"name": "function-name-0",
+"box": [
+6551647,
+3812248,
+2070030,
+880358
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "인증·접근 통제",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "인증·접근 통제"
+},
+{
+"name": "function-name-1",
+"box": [
+8144863,
+4472180,
+2070030,
+880358
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "모델·",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+},
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "소프트웨어",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+},
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "무결성",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "모델·소프트웨어무결성"
+},
+{
+"name": "function-name-2",
+"box": [
+8852382,
+6041603,
+1974856,
+927945
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "입력 검증·",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+},
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "실행 안전",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "입력 검증·실행 안전"
+},
+{
+"name": "function-name-3",
+"box": [
+8144863,
+7658612,
+2070030,
+880358
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "실행 상태",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+},
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "격리·재사용",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "실행 상태격리·재사용"
+},
+{
+"name": "function-name-4",
+"box": [
+6551647,
+8318544,
+2070030,
+880358
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "정보·통신 보호",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "정보·통신 보호"
+},
+{
+"name": "function-name-5",
+"box": [
+4958431,
+7658612,
+2070030,
+880358
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "서비스",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+},
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "가용성",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "서비스가용성"
+},
+{
+"name": "function-name-6",
+"box": [
+4346086,
+6041603,
+1974856,
+927945
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "구성·변경",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+},
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "관리",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "구성·변경관리"
+},
+{
+"name": "function-name-7",
+"box": [
+4958431,
+4472180,
+2070030,
+880358
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "감사 기록·",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+},
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "상태 확인",
+"sz": "1780",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "감사 기록·상태 확인"
+},
+{
+"name": "engine-hub-title",
+"box": [
+6563544,
+6077293,
+2046237,
+856564
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "서빙엔진",
+"sz": "2342",
+"b": "1",
+"color": "#FFFFFF",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+},
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "보호",
+"sz": "2342",
+"b": "1",
+"color": "#FFFFFF",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "서빙엔진보호"
+},
+{
+"name": "governance-label",
+"box": [
+4729162,
+1352550,
+5715000,
+381000
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "거버넌스",
+"sz": "2100",
+"b": "1",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "거버넌스"
+},
+{
+"name": "governance-roles",
+"box": [
+4729162,
+1781175,
+5715000,
+333375
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "보안 정책 / 역할과 책임 / 승인과 예외 관리",
+"sz": "1650",
+"b": "0",
+"color": "#002060",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "보안 정책 / 역할과 책임 / 승인과 예외 관리"
+},
+{
+"name": "core-process-label-0",
+"box": [
+6634162,
+2647950,
+1905000,
+762000
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "계획 및 설계",
+"sz": "1950",
+"b": "1",
+"color": "#FFFFFF",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "계획 및 설계"
+},
+{
+"name": "core-process-label-1",
+"box": [
+9940629,
+5050239,
+1905000,
+762000
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "도입 및",
+"sz": "1950",
+"b": "1",
+"color": "#FFFFFF",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+},
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "구성",
+"sz": "1950",
+"b": "1",
+"color": "#FFFFFF",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "도입 및구성"
+},
+{
+"name": "core-process-label-2",
+"box": [
+8677671,
+8937224,
+1905000,
+762000
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "운영",
+"sz": "1950",
+"b": "1",
+"color": "#FFFFFF",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "운영"
+},
+{
+"name": "core-process-label-3",
+"box": [
+4590653,
+8937224,
+1905000,
+762000
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "유지보수",
+"sz": "1950",
+"b": "1",
+"color": "#FFFFFF",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "유지보수"
+},
+{
+"name": "core-process-label-4",
+"box": [
+3327695,
+5050239,
+1905000,
+762000
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "폐기",
+"sz": "1950",
+"b": "1",
+"color": "#FFFFFF",
+"font": "Apple SD Gothic Neo"
+}
+],
+"endsz": null
+}
+],
+"text": "폐기"
+}
+]

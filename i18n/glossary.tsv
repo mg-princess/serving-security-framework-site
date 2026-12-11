@@ -1,0 +1,224 @@
+ko	en	note
+LLM 서빙엔진 보안 프레임워크	LLM Serving Engine Security Framework	site and framework name
+서빙엔진	serving engine	also 서빙 엔진
+프레임워크	framework
+프레임워크 안내	Framework overview	sidebar entry
+생애주기	lifecycle
+생애주기 점검	Lifecycle checks	tab name
+생애주기 점검 안내	Lifecycle checks overview	sidebar entry
+생애주기별 보안 요구사항과 점검	Security requirements and checks by lifecycle stage	page title
+생애주기별 보안 활동	Security activities by lifecycle stage	chapter 5 title
+생애주기 단계	lifecycle stage
+계획 및 설계	Planning and design	stage 1
+도입 및 구성	Adoption and configuration	stage 2
+운영	Operation	stage 3 (as a stage name); "operation(s)" in prose
+유지보수	Maintenance	stage 4
+폐기	Decommissioning	stage 5
+위협지도	Threat map
+설정·실행 참고	Setup and run reference	guide section
+설정·실행 참고 안내	Setup and run reference overview	sidebar entry
+전체 점검 항목	All checks
+전체 점검 항목 안내	All checks overview	sidebar entry
+부록	Appendix	keep the same letter: 부록 B → Appendix B (the site renumbers letters at runtime)
+장	Chapter	1장 → Chapter 1
+절	Section	1.1절 → Section 1.1
+충족	Met	verdict
+미충족	Not met	verdict
+미확인	Unverified	verdict
+해당 없음	Not applicable	verdict
+판정	verdict	the decision; 판정하다 → decide / give a verdict
+판정 기준	verdict criteria
+보호 분야	protection area	eight areas
+인증·접근 통제	Authentication and access control	protection area
+모델·소프트웨어 무결성	Model and software integrity	protection area
+입력 검증·실행 안전	Input validation and execution safety	protection area
+실행 상태 격리·재사용	Execution state isolation and reuse	protection area
+정보·통신 보호	Data and communication protection	protection area
+서비스 가용성	Service availability	protection area
+구성·변경 관리	Configuration and change management	protection area
+감사 기록·상태 확인	Audit records and status checks	protection area
+보호 요구	protection requirement
+보호 조치	safeguard	plural: safeguards
+보호 대상	what must be protected / protected assets
+보호 자산	protected asset
+보안 목표	security objective
+거버넌스	governance
+위험관리	risk management
+위험 평가	risk assessment
+남은 위험	residual risk
+점검	check	the framework's unit of verification; 점검하다 → check
+세부 점검	detailed check	the 81 CHK items
+점검 항목	check item
+점검 문항	check question	the 53 lifecycle questions
+점검표	checklist	also 체크리스트
+점검 ID	Check ID
+점검 범위	scope of the check / check scope
+시험	test
+시험 선정	test selection
+시험 결과	test result
+조건부 하위시험	conditional sub-test
+시험기	test harness	BYUL 시험기 → the BYUL test harness
+증거	evidence	uncountable
+확인 방법	How to verify	section label
+확인	verify / confirm	pick by context; 확인한다 at the end of a procedure → imperative "Verify …"
+대조	compare … against …
+승인	approval / approve
+승인 목록	approved list
+승인 구성	approved configuration
+승인 범위	approved scope
+허용 범위	permitted scope
+권한	permission	privilege when about elevated rights
+권한 검사	authorization check
+인증·인가	authentication and authorization
+계정	account
+담당자	owner	person responsible for a task
+운영 담당자	operator
+책임자	accountable person	운영 책임자 → operations lead
+역할	role
+요청	request
+정상 요청	legitimate request
+요청 경로	request path
+진입점	entry point
+요청 처리	request handling
+접수 제한	admission limits	limits applied when requests are accepted
+자원 한도	resource limit
+응답	response
+호출자	caller
+사용자·외부 호출자	users and external callers
+업무 앱·Gateway	business app or gateway
+게이트웨이	gateway
+요청 수신부	request front end	figure component
+실행 제어부	execution controller	figure component (batching, scheduling, state)
+실행 worker	execution worker
+워커	worker
+모델·자료 저장소	model and data store
+관측·기록 시스템	observability and logging system
+관측	observability / monitoring
+로그	log
+기록	record / log	운영 기록 → operational records
+감사 기록	audit log
+배포	deployment
+배포 구성	deployment configuration
+배포 환경	deployment environment
+실행 환경	runtime environment
+환경 기록	environment record
+구성	configuration
+설정	setting / configuration	설정값 → setting value
+변경	change
+변경 관리	change management
+변경 검토	change review
+롤백	rollback
+복원	restore
+복구	recovery
+백업	backup
+장애	failure / outage
+사고 대응	incident response	보안 사고 → security incident
+취약점	vulnerability
+공개 취약점	published vulnerability
+보안 공지	security advisory
+제보	report (vulnerability report)
+예외	exception
+보류	deferral / on hold
+기한	deadline
+판본	version	of an engine or document
+적용·검증 범위	Scope of application and verification	appendix E title
+적용 사례	worked example
+최소 적용 세트	minimum set	최소 적용 세트 12문항 → minimum set of 12 questions
+공통 보호	common protections
+사용 기능	features in use
+피해 영향	impact
+위협	threat
+위협 시나리오	threat scenario
+시나리오	scenario
+공격자	attacker
+신뢰 경계	trust boundary
+공급원	source	model or code source
+공급망	supply chain
+무결성	integrity
+가용성	availability
+기밀성	confidentiality
+격리	isolation
+재사용	reuse
+캐시	cache	KV 캐시 → KV cache; 접두 캐시 → prefix cache
+가중치	weights	model weights
+어댑터	adapter	LoRA adapter
+적재	loading	모델 적재 → model loading
+반입	intake	bringing a model or engine into the organization
+비사용·비노출	not in use and not exposed	exclusion basis
+정책	policy
+운영 기준	operating standard
+조직	organization
+서비스	service
+보존	retention	보존 기한 → retention period
+삭제	deletion
+개인정보	personal information
+개인정보 보호법	Personal Information Protection Act (PIPA)
+ISMS-P	ISMS-P	Korean certification; keep as is
+KISA	KISA	Korea Internet & Security Agency
+BYUL	BYUL	tool name, keep
+# Added during phase 1 (decided while translating; keep using these)
+승인권자	approver	
+평가자	assessor	
+정상 대조	normal-behavior comparison	
+보완	remediation	보완 조치 for exceptions → compensating controls
+세부시험	detailed test	
+분기	branch	test branch
+적용 조건	applicability conditions	
+성립 조건	preconditions	
+인증정보	credentials	
+관리 API	management API	
+대리 접근	proxied access	
+접점	interface	
+대표 시나리오	representative scenarios	
+점검 근거	check basis	
+기준 판본	baseline version	
+근거 판본	reference version	
+설치판	installed build	
+승인본	approved version	
+수정판	patched version	
+실행 계정	run-as account	
+실행기	runner	
+실행시험	runtime test	
+재실행	replay	diagnostic or CUDA Graph replay
+계측	instrumentation	
+집행 위치	enforcement point	
+공유 집단	sharing group	
+작업 인가	operation authorization	
+주체	principal	
+위험관리대장	risk register	
+낮음 / 중간 / 높음	Low / Medium / High	
+미정	Undetermined	status value
+미실행 / 미수집	Not run / Not collected	status values
+비적용	N/A	tool status
+충돌	Conflict	tool status
+확인할 내용	What to check	
+필수 검사	required checks	
+사용 보류	withhold use	
+승인 묶음	approved bundle	
+접수 제한	restrict admission	as an action; 접수 제한 (noun) → admission limits
+중단 재배포	stop-and-redeploy	
+복귀	rollback	
+요청 원장	request ledger	
+세대	generation	model or state generation
+저장 응답	stored response	
+전환	cutover	failover when switching to a fallback model
+기동 / 재기동	startup / restart	
+파기	destruction	
+회수	revoke (keys) / reclaim (resources)	
+교체	rotate	keys
+위탁	outsourcing	재수탁자 → subcontractor
+연락망	contact list	
+신고·통지	reporting to authorities and notification	
+재발 방지 조치	measures to prevent recurrence	
+복원 시험	restore test	
+복구 목표	recovery objectives	
+보안 책임자	security lead	
+운영 자료	production data	
+대화 템플릿	chat template	
+구성도	diagram	architecture diagram when the system architecture is meant
+고영향 인공지능	high-impact AI	
+책임 추적성	accountability	
+인공지능기본법	AI Basic Act (인공지능기본법)	
+참고 절차	reference procedure	
+업무 흐름	workflow	
+완료 기준	completion criteria	

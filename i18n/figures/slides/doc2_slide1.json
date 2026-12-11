@@ -1,0 +1,966 @@
+[
+{
+"name": "title 서빙 전체 흐름 · 604",
+"box": [
+504825,
+2052637,
+11049000,
+561975
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "서빙엔진의 주요 구성요소",
+"sz": "2900",
+"b": "1",
+"color": "#0B163F",
+"font": "페이퍼로지 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "서빙엔진의 주요 구성요소"
+},
+{
+"name": "section 요청 처리 · 모델 준비 · 운영과  · 608",
+"box": [
+6219825,
+3652837,
+8001000,
+342900
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "서빙엔진",
+"sz": "1750",
+"b": "1",
+"color": "#FFFFFF",
+"font": "페이퍼로지 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "서빙엔진"
+},
+{
+"name": "label 요청·응답 처리 · 624",
+"box": [
+552450,
+6100762,
+1790700,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "사용자·외부 호출자",
+"sz": "1600",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "사용자·외부 호출자"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+523875,
+6462712,
+1847850,
+514350
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "요청 전송 · 응답 수신",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "요청 전송 · 응답 수신"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+2057400,
+4519612,
+1809750,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "요청",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "요청"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+2057400,
+5729287,
+1809750,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "응답·오류",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "응답·오류"
+},
+{
+"name": "label 요청·응답 처리 · 624",
+"box": [
+3676650,
+6100762,
+1714500,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "업무 앱·Gateway",
+"sz": "1600",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "업무 앱·Gateway"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+3581400,
+6462712,
+1905000,
+514350
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "인증·인가 · 요청 제한",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+},
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "구성에 따라 사용",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "인증·인가 · 요청 제한구성에 따라 사용"
+},
+{
+"name": "label 요청·응답 처리 · 624",
+"box": [
+6210300,
+6100762,
+1809750,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "요청 수신부",
+"sz": "1600",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "요청 수신부"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+6191250,
+6462712,
+1847850,
+381000
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "입력 처리 · 실행 요청 전달",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "입력 처리 · 실행 요청 전달"
+},
+{
+"name": "label 요청·응답 처리 · 624",
+"box": [
+9020175,
+6100762,
+1866900,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "실행 제어부",
+"sz": "1600",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "실행 제어부"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+8905875,
+6462712,
+2095500,
+381000
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "요청 배치 · 일정·상태 관리",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "요청 배치 · 일정·상태 관리"
+},
+{
+"name": "label 요청·응답 처리 · 624",
+"box": [
+12039600,
+6100762,
+2095500,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "실행 worker와 CPU·GPU",
+"sz": "1500",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "실행 worker와 CPU·GPU"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+12039600,
+6462712,
+2095500,
+381000
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "모델 계산 · 장치 실행",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "모델 계산 · 장치 실행"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+5095875,
+4519612,
+1381125,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "요청",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "요청"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+5048250,
+5729287,
+1485900,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "응답·오류",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "응답·오류"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+7715250,
+4519612,
+1543050,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "실행 요청",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "실행 요청"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+7715250,
+5729287,
+1543050,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "실행 결과",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "실행 결과"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+10639425,
+4519612,
+1685925,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "작업 배정·입력",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "작업 배정·입력"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+10639425,
+5729287,
+1685925,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "계산 결과·상태",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "계산 결과·상태"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+13211175,
+7548562,
+1266825,
+581025
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "모델·설정·코드",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "모델·설정·코드"
+},
+{
+"name": "label 요청·응답 처리 · 624",
+"box": [
+11772900,
+9529762,
+2609850,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "모델·자료 저장소",
+"sz": "1600",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "모델·자료 저장소"
+},
+{
+"name": "body 실행 입력 · 642",
+"box": [
+9429750,
+7510462,
+2286000,
+647700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "요청·실행 상태",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+},
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "모델·관리 기록",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "요청·실행 상태모델·관리 기록"
+},
+{
+"name": "label 요청·응답 처리 · 624",
+"box": [
+7858125,
+9529762,
+2762250,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "관측·기록 시스템",
+"sz": "1600",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "관측·기록 시스템"
+}
+]

@@ -1,0 +1,1586 @@
+[
+{
+"name": "header · 서빙엔진 보안을 하나의 기준으로",
+"box": [
+2032000,
+3008058,
+5633542,
+412496
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "서빙 엔진 보안 프레임워크와 솔루션",
+"sz": "2900",
+"b": "1",
+"color": "#0B163F",
+"font": "페이퍼로지 7 Bold"
+},
+{
+"t": " ",
+"sz": "2900",
+"b": "1",
+"color": "#0B163F",
+"font": "페이퍼로지 7 Bold"
+}
+],
+"endsz": "2900"
+}
+],
+"text": "서빙 엔진 보안 프레임워크와 솔루션 "
+},
+{
+"name": "enterprise-input · 기업 환경·정책",
+"box": [
+2609850,
+4190264,
+1222772,
+192024
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "기업 환경·정책",
+"sz": "1350",
+"b": "1",
+"color": "#142B48",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1350"
+}
+],
+"text": "기업 환경·정책"
+},
+{
+"name": "enterprise-input · 엔진 · 모델 · 배포 구성",
+"box": [
+2445743,
+4505224,
+1383704,
+142240
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "엔진 · 모델 · 배포 구성",
+"sz": "1000",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": "1000"
+}
+],
+"text": "엔진 · 모델 · 배포 구성"
+},
+{
+"name": "enterprise-input · 허용 범위 · 운영 기준",
+"box": [
+2481958,
+4714774,
+1311275,
+142240
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "허용 범위 · 운영 기준",
+"sz": "1000",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": "1000"
+}
+],
+"text": "허용 범위 · 운영 기준"
+},
+{
+"name": "common-framework · 서빙엔진 보안 프레임워크",
+"box": [
+5160103,
+4128804,
+2690019,
+248920
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "서빙 엔진 ",
+"sz": "1750",
+"b": "1",
+"color": "#FFFFFF",
+"font": "페이퍼로지 7 Bold"
+},
+{
+"t": "보안 프레임워크",
+"sz": "1750",
+"b": "1",
+"color": "#FFD45C",
+"font": "페이퍼로지 7 Bold"
+}
+],
+"endsz": "1750"
+}
+],
+"text": "서빙 엔진 보안 프레임워크"
+},
+{
+"name": "common-framework · 공급물",
+"box": [
+5450094,
+4673499,
+469900,
+142240
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "공급물",
+"sz": "1100",
+"b": "1",
+"color": "#FFFFFF",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "공급물"
+},
+{
+"name": "common-framework · 요청·공유",
+"box": [
+7102364,
+4683024,
+630138,
+142240
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "요청·공유",
+"sz": "1100",
+"b": "1",
+"color": "#FFFFFF",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "요청·공유"
+},
+{
+"name": "common-framework · 실행·통신",
+"box": [
+8708846,
+4683024,
+630138,
+142240
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "실행·통신",
+"sz": "1100",
+"b": "1",
+"color": "#FFFFFF",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "실행·통신"
+},
+{
+"name": "common-framework · 배포·변경",
+"box": [
+10355310,
+4683024,
+630138,
+142240
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "배포·변경",
+"sz": "1100",
+"b": "1",
+"color": "#FFFFFF",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "배포·변경"
+},
+{
+"name": "common-framework · 관측·감사",
+"box": [
+12007580,
+4683024,
+630138,
+142240
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "관측·감사",
+"sz": "1100",
+"b": "1",
+"color": "#FFFFFF",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "관측·감사"
+},
+{
+"name": "common-criteria · 공통 점검 기준",
+"box": [
+6823491,
+5155367,
+1195586,
+184912
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "공통 점검 기준",
+"sz": "1300",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1300"
+}
+],
+"text": "공통 점검 기준"
+},
+{
+"name": "common-criteria · 체크리스트   ·   시험·판정 기준   ·   운영 정책",
+"box": [
+8455441,
+5160193,
+3244652,
+170688
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "체크리스트   ·   시험·판정 기준   ·   운영 정책",
+"sz": "1200",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1200"
+}
+],
+"text": "체크리스트   ·   시험·판정 기준   ·   운영 정책"
+},
+{
+"name": "common-criteria · 시험 판정에 적용",
+"box": [
+5565986,
+5795587,
+1018381,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "시험 판정에 적용",
+"sz": "1200",
+"b": "1",
+"color": "#EEF3F9",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1200"
+}
+],
+"text": "시험 판정에 적용"
+},
+{
+"name": "common-criteria · 운영 정책에 적용",
+"box": [
+11854613,
+5795587,
+1018381,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "운영 정책에 적용",
+"sz": "1200",
+"b": "1",
+"color": "#EEF3F9",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1200"
+}
+],
+"text": "운영 정책에 적용"
+},
+{
+"name": "update-validation · 업데이트 검증",
+"box": [
+2800350,
+6339114,
+1621532,
+270256
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "업데이트 검증",
+"sz": "1900",
+"b": "1",
+"color": "#1752BB",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": "1900"
+}
+],
+"text": "업데이트 검증"
+},
+{
+"name": "update-validation · 업데이트 전, 현재와 후보 환경을 같은 기준으로 비교",
+"box": [
+2470150,
+6692448,
+3547666,
+163576
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "업데이트 전, 현재와 후보 환경을 같은 기준으로 비교",
+"sz": "1150",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": "1150"
+}
+],
+"text": "업데이트 전, 현재와 후보 환경을 같은 기준으로 비교"
+},
+{
+"name": "update-validation · 현재",
+"box": [
+2830510,
+7810665,
+330200,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "현재",
+"sz": "1100",
+"b": "1",
+"color": "#1752BB",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "현재"
+},
+{
+"name": "update-validation · 비교 시험",
+"box": [
+3486740,
+7810665,
+613966,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "비교 시험",
+"sz": "1100",
+"b": "1",
+"color": "#1752BB",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "비교 시험"
+},
+{
+"name": "update-validation · 후보",
+"box": [
+4426140,
+7810665,
+330200,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "후보",
+"sz": "1100",
+"b": "1",
+"color": "#1752BB",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "후보"
+},
+{
+"name": "update-validation · 결과·증거",
+"box": [
+5609736,
+7810665,
+603052,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "결과·증거",
+"sz": "1100",
+"b": "1",
+"color": "#1752BB",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "결과·증거"
+},
+{
+"name": "update-validation · 제공 결과",
+"box": [
+2641600,
+8438825,
+613966,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "제공 결과",
+"sz": "1100",
+"b": "1",
+"color": "#1752BB",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "제공 결과"
+},
+{
+"name": "update-validation · 업데이트 검토 보고서 · 적용 판단 근거",
+"box": [
+3486150,
+8433872,
+2846883,
+177800
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "업데이트 검토 보고서 · 적용 판단 근거",
+"sz": "1250",
+"b": "1",
+"color": "#142B48",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1250"
+}
+],
+"text": "업데이트 검토 보고서 · 적용 판단 근거"
+},
+{
+"name": "runtime-control · 런타임 통제·관측",
+"box": [
+9124950,
+6357638,
+1926034,
+270256
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "런타임 통제 및 관측",
+"sz": "1900",
+"b": "1",
+"color": "#066B72",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": "1900"
+}
+],
+"text": "런타임 통제 및 관측"
+},
+{
+"name": "runtime-control · 운영 중, 승인한 정책·구성과 실제 상태를 확인",
+"box": [
+8794750,
+6692448,
+3090069,
+163576
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "운영 중, 승인한 정책·구성과 실제 상태를 확인",
+"sz": "1150",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": "1150"
+}
+],
+"text": "운영 중, 승인한 정책·구성과 실제 상태를 확인"
+},
+{
+"name": "runtime-control · 요청",
+"box": [
+9146097,
+7810665,
+330200,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "요청",
+"sz": "1100",
+"b": "1",
+"color": "#066B72",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "요청"
+},
+{
+"name": "runtime-control · 정책 확인",
+"box": [
+9874164,
+7810665,
+613966,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "정책 확인",
+"sz": "1100",
+"b": "1",
+"color": "#066B72",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "정책 확인"
+},
+{
+"name": "runtime-control · 서빙엔진",
+"box": [
+10854247,
+7810665,
+571500,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "서빙엔진",
+"sz": "1100",
+"b": "1",
+"color": "#066B72",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "서빙엔진"
+},
+{
+"name": "runtime-control · 상태 관측",
+"box": [
+11887114,
+7810665,
+613966,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "상태 관측",
+"sz": "1100",
+"b": "1",
+"color": "#066B72",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "상태 관측"
+},
+{
+"name": "runtime-control · 제공 결과",
+"box": [
+8966200,
+8438825,
+613966,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "제공 결과",
+"sz": "1100",
+"b": "1",
+"color": "#066B72",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1100"
+}
+],
+"text": "제공 결과"
+},
+{
+"name": "runtime-control · 요청 판정 기록 · 운영 구성 비교 결과",
+"box": [
+9810750,
+8433872,
+2743994,
+177800
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "요청 판정 기록 · 운영 구성 비교 결과",
+"sz": "1250",
+"b": "1",
+"color": "#142B48",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1250"
+}
+],
+"text": "요청 판정 기록 · 운영 구성 비교 결과"
+},
+{
+"name": "target-relationships · 목표 관계",
+"box": [
+6762751,
+6669726,
+1714500,
+147066
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "목표 관계",
+"sz": "1300",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 8 ExtraBold"
+}
+],
+"endsz": "1300"
+}
+],
+"text": "목표 관계"
+},
+{
+"name": "target-relationships · 검증 → 운영",
+"box": [
+7194352,
+6980114,
+813197,
+142240
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "검증 → 운영",
+"sz": "1000",
+"b": "1",
+"color": "#FFFFFF",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1000"
+}
+],
+"text": "검증 → 운영"
+},
+{
+"name": "target-relationships · 검증 결과",
+"box": [
+6753416,
+7237544,
+1723833,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "검증 결과",
+"sz": "950",
+"b": "1",
+"color": "#142B48",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "950"
+}
+],
+"text": "검증 결과"
+},
+{
+"name": "target-relationships · 담당자 검토·승인 후",
+"box": [
+6762751,
+7415344,
+1714499,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "담당자 검토·승인 후",
+"sz": "950",
+"b": "1",
+"color": "#142B48",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "950"
+}
+],
+"text": "담당자 검토·승인 후"
+},
+{
+"name": "target-relationships · 운영 기준에 반영",
+"box": [
+6753416,
+7593144,
+1723834,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "운영 기준에 반영",
+"sz": "950",
+"b": "1",
+"color": "#142B48",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "950"
+}
+],
+"text": "운영 기준에 반영"
+},
+{
+"name": "target-relationships · 재검증 ← 운영",
+"box": [
+7168952,
+7979565,
+940197,
+142240
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "재검증 ← 운영",
+"sz": "1000",
+"b": "1",
+"color": "#FFFFFF",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "1000"
+}
+],
+"text": "재검증 ← 운영"
+},
+{
+"name": "target-relationships · 운영 중 변경·위반 발견",
+"box": [
+6762751,
+8263150,
+1714500,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "운영 중 변경·위반 발견",
+"sz": "950",
+"b": "1",
+"color": "#142B48",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "950"
+}
+],
+"text": "운영 중 변경·위반 발견"
+},
+{
+"name": "target-relationships · 재검증 필요 항목으로 연결",
+"box": [
+6753417,
+8453650,
+1723834,
+135128
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "재검증 필요 항목으로 연결",
+"sz": "950",
+"b": "1",
+"color": "#142B48",
+"font": "프리젠테이션 6 SemiBold"
+}
+],
+"endsz": "950"
+}
+],
+"text": "재검증 필요 항목으로 연결"
+},
+{
+"name": "common-framework · 서빙엔진 보안 프레임워크",
+"box": [
+2717006,
+5769169,
+2690019,
+248920
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "none",
+"vert": null,
+"rot": null,
+"autofit": "norm",
+"fontScale": null,
+"lnSpcReduction": "10000"
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "서빙 엔진 ",
+"sz": "1750",
+"b": "1",
+"color": "#FFFFFF",
+"font": "페이퍼로지 7 Bold"
+},
+{
+"t": "보안 솔루션",
+"sz": "1750",
+"b": "1",
+"color": "#FFD45C",
+"font": "페이퍼로지 7 Bold"
+}
+],
+"endsz": "1750"
+}
+],
+"text": "서빙 엔진 보안 솔루션"
+}
+]

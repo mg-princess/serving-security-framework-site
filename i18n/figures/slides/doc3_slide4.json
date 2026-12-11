@@ -1,0 +1,821 @@
+[
+{
+"name": "title 운영 변경·관측 · 771",
+"box": [
+2028825,
+2052637,
+11049000,
+561975
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "운영 변경·관측",
+"sz": "2900",
+"b": "1",
+"color": "#0B163F",
+"font": "페이퍼로지 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "운영 변경·관측"
+},
+{
+"name": "section 운영자와 관리 기능의 권한 경계 · 775",
+"box": [
+4552950,
+3128962,
+8277225,
+342900
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "운영자와 관리 기능의 권한 경계",
+"sz": "1750",
+"b": "1",
+"color": "#FFFFFF",
+"font": "페이퍼로지 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "운영자와 관리 기능의 권한 경계"
+},
+{
+"name": "section 관측 자료 접근 경계 · 778",
+"box": [
+4552950,
+7500937,
+8277225,
+342900
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "l",
+"lnSpc": null,
+"runs": [
+{
+"t": "관측 자료 접근 경계",
+"sz": "1750",
+"b": "1",
+"color": "#FFFFFF",
+"font": "페이퍼로지 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "관측 자료 접근 경계"
+},
+{
+"name": "label 운영·배포 담당 · 782",
+"box": [
+2000250,
+5004625,
+1714500,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "운영·배포 담당",
+"sz": "1600",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "운영·배포 담당"
+},
+{
+"name": "label 배포·관리 처리 · 787",
+"box": [
+5000625,
+4977574,
+2095500,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "배포·관리 처리",
+"sz": "1600",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "배포·관리 처리"
+},
+{
+"name": "label 배포 설정·자격 · 793",
+"box": [
+10239375,
+4977574,
+2286000,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "배포 설정·자격",
+"sz": "1600",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "배포 설정·자격"
+},
+{
+"name": "label 요청 처리 · 모델 로딩 · 추론 실 · 797",
+"box": [
+7000875,
+6489763,
+4667250,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "요청 처리 · 모델 로딩 · 추론 실행",
+"sz": "1600",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "요청 처리 · 모델 로딩 · 추론 실행"
+},
+{
+"name": "label 관측 담당 · 801",
+"box": [
+2000250,
+9107995,
+1714500,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "관측 담당",
+"sz": "1600",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "관측 담당"
+},
+{
+"name": "label 기록 수집·조회 · 806",
+"box": [
+4905375,
+9107995,
+2286000,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "기록 수집·조회",
+"sz": "1600",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "기록 수집·조회"
+},
+{
+"name": "label 보존 기록(선택) · 812",
+"box": [
+10144125,
+9107995,
+2476500,
+323850
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "보존 기록(선택)",
+"sz": "1600",
+"b": "1",
+"color": "#0B163F",
+"font": "프리젠테이션 7 Bold"
+}
+],
+"endsz": null
+}
+],
+"text": "보존 기록(선택)"
+},
+{
+"name": "body 로그·진단 사본 · 813",
+"box": [
+10144125,
+9460420,
+2476500,
+447675
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "로그·진단 사본",
+"sz": "1150",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "로그·진단 사본"
+},
+{
+"name": "body 설정·관리 자격 · 815",
+"box": [
+2952750,
+3605212,
+1428750,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "설정·관리 자격",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "설정·관리 자격"
+},
+{
+"name": "body 반영 결과 · 817",
+"box": [
+3190875,
+4719637,
+1143000,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "반영 결과",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "반영 결과"
+},
+{
+"name": "body 유효 설정·자격 배치 · 819",
+"box": [
+7477125,
+3767137,
+2476500,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "유효 설정·자격 배치",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "유효 설정·자격 배치"
+},
+{
+"name": "body 중단·변경 명령(선택) · 821",
+"box": [
+6534150,
+4891087,
+2286000,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "중단·변경 명령(선택)",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "중단·변경 명령(선택)"
+},
+{
+"name": "body 설정·자격 전달 · 823",
+"box": [
+10382250,
+6081712,
+2000250,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "설정·자격 전달",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "설정·자격 전달"
+},
+{
+"name": "body 요청·모델·추론·관리 기록 · 825",
+"box": [
+9382125,
+7072312,
+3333750,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "요청·모델·추론·관리 기록",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "요청·모델·추론·관리 기록"
+},
+{
+"name": "body 조회 조건·자격 · 827",
+"box": [
+2943225,
+7948612,
+1428750,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "조회 조건·자격",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "조회 조건·자격"
+},
+{
+"name": "body 허용 기록 · 829",
+"box": [
+3143250,
+9253537,
+1143000,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "허용 기록",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "허용 기록"
+},
+{
+"name": "body 기록 보존 · 831",
+"box": [
+7905750,
+8148637,
+1619250,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "기록 보존",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "기록 보존"
+},
+{
+"name": "body 기록 조회 · 833",
+"box": [
+7905750,
+9186862,
+1619250,
+266700
+],
+"rot": null,
+"body": {
+"anchor": "ctr",
+"lIns": "0",
+"tIns": "0",
+"rIns": "0",
+"bIns": "0",
+"wrap": "square",
+"vert": null,
+"rot": null,
+"autofit": null
+},
+"fill": null,
+"paras": [
+{
+"algn": "ctr",
+"lnSpc": null,
+"runs": [
+{
+"t": "기록 조회",
+"sz": "1250",
+"b": null,
+"color": "#516681",
+"font": "프리젠테이션 5 Medium"
+}
+],
+"endsz": null
+}
+],
+"text": "기록 조회"
+}
+]
